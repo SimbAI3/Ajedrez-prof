@@ -1,6 +1,6 @@
 // Service worker: deja la app disponible sin internet.
 // Muestra primero lo guardado y, si hay internet, actualiza en segundo plano.
-const V = 'ajedrez-v1';
+const V = 'ajedrez-v2';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
